@@ -1,14 +1,14 @@
-# Interview — 2026-06-18 — News App
+# news-app-deliverables
 
-Three artifacts from the system design + live coding interview for a Senior Flutter Developer role.
+Three artifacts from the system design + live coding interview for a Senior Flutter Developer role (2026-06-18).
 
 ## Contents
 
-| File | What it is |
+| Folder | What it is |
 |---|---|
-| `solution.zip` | What I built live in the 90-min coding round. Clean architecture, Bloc, Hive, dartz, `Result<Error, Data>`, full file tree. |
-| `what_id_do_with_more_time.zip` | The version I'd write without time pressure — same architecture, but tighter, with all the non-feature details (Hive TypeAdapter, Either mapping, lifecycle observers) done correctly. |
-| `my_ai_rag_system.zip` | A side project: my `knowledge-garden` skill for [Hermes](https://github.com) — a Telegram bot that ingests URLs into an Obsidian vault with hybrid (vector + graph) RAG search. |
+| `news_app/` | What I built live in the 90-min coding round. Clean architecture, Bloc, Hive, dartz, `Result<Error, Data>`, full file tree. |
+| `news_app_reference/` | The version I'd write without time pressure — same architecture, but tighter, with all the non-feature details (Hive TypeAdapter, Either mapping, lifecycle observers) done correctly. |
+| `knowledge_garden/` | Side project: my `knowledge-garden` skill for Hermes — a Telegram bot that ingests URLs into an Obsidian vault with hybrid (vector + graph) RAG search. See `knowledge_garden/README.md`. |
 
 ## What the interview asked
 
@@ -20,24 +20,16 @@ Three artifacts from the system design + live coding interview for a Senior Flut
 > - Handle large article lists efficiently
 > - Gracefully handle network failures; show previously fetched articles
 
-System design: see the SD drawing I did live in the interview (saved in the recruiter's notes).
-Implementation: see `solution.zip` (live) vs `what_id_do_with_more_time.zip` (ideal).
-
 ## Run
 
 ```bash
-# Solution (live)
-cd solution && unzip ../news_app.zip && cd news_app
-flutter pub get
-flutter run
+# Live solution
+cd news_app && flutter pub get && flutter run
 
 # Reference
-cd what_id_do_with_more_time && unzip ../08-news-app-mobile.zip && cd implementation/mobile
-flutter pub get
-flutter run
+cd news_app_reference && flutter pub get && flutter run
 
-# RAG skill — see README inside
-cd my_ai_rag_system && unzip ../my_ai_rag_system.zip
+# RAG skill — see knowledge_garden/README.md
 ```
 
 ## Note
